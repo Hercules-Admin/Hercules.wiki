@@ -1,0 +1,29 @@
+Git Command
+●Config account	
+　<code>git config --global user.email	[email] </code>
+　<code>git config --global user.name   [name]</code>
+
+●Create local repository
+　Khoi tao repository 
+　　<code>git init</code>
+　　<code>git init [folder name]</code>
+
+　To Track file
+　　<code>git add [file_name] or git add *</code>
+
+　To view status
+　　<code>git status</code>
+
+●Create repository on github.com	
+　To clone
+　　<code>git clone [address]</code>
+
+　To commit
+　　<code>git commit [file_name] -m [command]</code>
+　To push changed to server github.com
+　　<code>git push</code>
+　　　　　account:
+　　　　　pass:
+　To Compare 
+　　<code>git diff HEAD^ HEAD</code>	// compare 2 version lien tiep
+　　<code>git diff HEAD~2 HEAD</code>   // compare 2 version bat ki
